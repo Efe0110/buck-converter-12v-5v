@@ -1,0 +1,11 @@
+References,Qty,Value,Footprint,Manufacturer part number,Description
+J1,1,VIN 12V,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",Phoenix 1715721,"Terminal block, 5.08 mm"
+D2 D1,2,SS54,D_SMC,SS54,"5A 40V Schottky (D1 catch, D2 reverse-polarity)"
+C1,1,470uF/35V,CP_Radial_D10.0mm_P5.00mm,Panasonic EEU-FR1V471,"Low-ESR electrolytic, input bulk"
+C2 C4,2,100nF/50V,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,KEMET C1206C104K5RACTU,X7R ceramic bypass
+U1,1,LM2596S-5.0,TO-263-5_TabPin3,TI LM2596SX-5.0/NOPB,5V 3A 150kHz buck regulator
+L1,1,33uH,L_Bourns_SRR1260,Bourns SRR1260-330M,"33uH shielded, 3A Irms, 2.8A Isat"
+C3,1,220uF/25V,CP_Radial_D8.0mm_P3.50mm,Panasonic EEU-FR1E221,"Low-ESR electrolytic, output"
+R1,1,1k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,Yageo RC0805FR-071KL,LED resistor
+D3,1,GREEN,LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,Lite-On LTST-C170KGKT,Output-present indicator LED
+J2,1,VOUT 5V,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",Phoenix 1715721,"Terminal block, 5.08 mm"

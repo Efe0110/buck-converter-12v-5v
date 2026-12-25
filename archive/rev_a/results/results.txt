@@ -1,0 +1,13 @@
+Buck 12V->5V, fs=150 kHz, L=33 uH, C=220 uF
+PID: Kp=0.2862 Ki=1392 Kd=1.443e-05 N=2.513e+05
+Hand calc: D=0.4454, dIL=0.617 A, dVout<=20.9 mV, Lmin=32.4 uH
+
+Load 1 A: Vout=5.0000 V, dVout=18.4 mVpp (0.37%), dIL=0.615 App, duty=0.4393
+          efficiency (conduction only)=94.28%, incl. switching-loss estimate=93.17%
+Load 2 A: Vout=5.0000 V, dVout=18.3 mVpp (0.37%), dIL=0.617 App, duty=0.4454
+          efficiency (conduction only)=93.04%, incl. switching-loss estimate=92.19%
+
+Start-up peak: 5.009 V, peak inductor current: 2.57 A
+1->2 A: min 4.900 V, back within +/-1% after 87 us
+2->1 A: max 5.100 V
+Crossover 5.2 kHz, phase margin 55 deg, gain margin 14.8 dB

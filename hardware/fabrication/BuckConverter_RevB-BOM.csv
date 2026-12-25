@@ -1,0 +1,25 @@
+References,Qty,Value,Footprint,Manufacturer part number,Description
+J1 J2,2,Terminal 1x02,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",Phoenix 1715721,"Input / output terminal block, 5.08 mm"
+F1,1,3A,Fuse_1206_3216Metric_Pad1.42x1.75mm_HandSolder,Littelfuse 0466003.NR,"3A 32V fast-acting fuse, 1206"
+Q1,1,AO3401A,SOT-23,AOS AO3401A,"-30V P-MOSFET, reverse-polarity protection"
+D2,1,BZT52C10,D_SOD-123,Diodes BZT52C10-7-F,"10V Zener, Q1 gate clamp"
+R1,1,10k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,Yageo RC0603FR-0710KL,Q1 gate pull-down
+D1,1,SMAJ15A,D_SMA,Littelfuse SMAJ15A,15V 400W unidirectional TVS
+C1,1,1uF/50V,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,Murata GRM21BR71H105KA12L,"X7R, input filter"
+FB1,1,120R@100MHz,L_1206_3216Metric,Murata BLM31PG121SN1L,"Ferrite bead 3.5A, 20 mOhm max"
+C2,1,100uF/35V,CP_Elec_6.3x7.7,Panasonic EEE-FK1V101XP,"Bulk capacitor, damps input filter"
+C3 C4,2,10uF/50V,C_1210_3225Metric_Pad1.33x2.70mm_HandSolder,Murata GRM32ER71H106KA12L,"X7R, input"
+C5,1,220nF/50V,C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,KEMET C0603C224K5RACTU,"X7R, high-frequency input"
+R2 R4 R8,3,100k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,Yageo RC0603FR-07100KL,1% resistor
+R3,1,18k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,Yageo RC0603FR-0718KL,"UVLO divider, bottom"
+U1,1,LMR33630ADDA,Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias,TI LMR33630ADDAR,36V 3A 400kHz synchronous buck
+C6,1,1uF/16V,C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,Murata GRM188R71C105KA12D,"X7R, VCC decoupling"
+C7,1,100nF/50V,C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,KEMET C0603C104K5RACTU,"X7R, bootstrap"
+L1,1,8.2uH,L_Coilcraft_XAL6060-XXX,Coilcraft XAL6060-822MEC,"Shielded, 24 mOhm typ, Isat 8.4A"
+C8 C9 C10 C11,4,22uF/16V,C_1210_3225Metric_Pad1.33x2.70mm_HandSolder,Murata GRM32ER71C226KEA8L,"X7R, output"
+R5,1,24.9k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,Yageo RC0603FR-0724K9L,"Feedback, bottom (1%)"
+R6,1,49.9,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,Yageo RC0603FR-0749R9L,Loop-injection resistor
+Q2,1,2N7002,SOT-23,onsemi 2N7002,PG LED driver
+D3,1,GREEN,LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder,Lite-On LTST-C190KGKT,Power-good LED
+R9,1,1k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,Yageo RC0603FR-071KL,LED resistor
+J3,1,Header 1x03,PinHeader_1x03_P2.54mm_Vertical,Generic 1x03 2.54 mm,EN / PG / GND header

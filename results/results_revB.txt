@@ -1,0 +1,14 @@
+Rev B: LMR33630A, 12V->5V, fs=400 kHz, L=8.2 uH, Cout=60 uF effective
+Hand calc: D=0.4351, dIL=0.895 A, Ipk=2.45 A, dVout=5.6 mV
+
+Load 1 A: Vout=5.0161 V, dVout=4.7 mVpp (0.09%), dIL=0.891 App, Ipk=1.45 A, duty=0.4299
+          conduction loss=134 mW, total loss=0.30 W typ / 0.36 W max RDS(on)
+          efficiency=94.3% typ / 93.3% max RDS(on) (switching and fixed losses estimated)
+Load 2 A: Vout=5.0161 V, dVout=4.7 mVpp (0.09%), dIL=0.890 App, Ipk=2.44 A, duty=0.4408
+          conduction loss=503 mW, total loss=0.72 W typ / 0.93 W max RDS(on)
+          efficiency=93.3% typ / 91.5% max RDS(on) (switching and fixed losses estimated)
+
+Start-up peak: 5.026 V, peak inductor current: 1.60 A
+1->2 A: min 4.956 V, back within +/-1% after 13 us
+2->1 A: max 5.080 V
+Loop (representative compensator): crossover 40 kHz, phase margin 62 deg, gain margin 11.2 dB
